@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Linkify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <header class="header">
+    <a href="index.html" class="logo">Link<span>ify</span></a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Convert</a>
+      <a href="about.html" class="nav-link active">About</a>
+      <a href="how.html" class="nav-link">Cara kerja</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <span class="theme-icon"></span>
+    </button>
+  </header>
+
+  <main class="main page">
+    <section class="page-hero">
+      <p class="eyebrow">About</p>
+      <h1 class="page-title">Tool sederhana<br>untuk berbagi media</h1>
+    </section>
+
+    <section class="page-content">
+      <div class="text-block">
+        <p>
+          Linkify mengubah foto atau video apa pun menjadi link sementara
+          yang bisa dibagikan — tanpa akun, tanpa server, tanpa menunggu.
+        </p>
+        <p>
+          Semua proses terjadi di browser kamu. Kami memakai File API dan
+          Object URL bawaan browser, sehingga file media tidak pernah
+          meninggalkan perangkatmu. Link aktif selama tab ini masih terbuka.
+        </p>
+        <p>
+          Didesain dengan semangat website interaktif di Awwwards:
+          tipografi tegas, motion halus, dan fokus pada pengalaman.
+        </p>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value">0</span>
+          <span class="stat-label">Server</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">100%</span>
+          <span class="stat-label">Client-side</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">∞</span>
+          <span class="stat-label">File didukung</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Linkify · Dibuat dengan pure HTML, CSS &amp; JS</p>
+    <p class="footer-note">Terinspirasi dari pengalaman interaktif di Awwwards</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

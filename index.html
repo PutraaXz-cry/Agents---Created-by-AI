@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linkify — Foto & Video jadi Link</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <header class="header">
+    <a href="index.html" class="logo">Link<span>ify</span></a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Convert</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="how.html" class="nav-link">Cara kerja</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <span class="theme-icon"></span>
+    </button>
+  </header>
+
+  <main class="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Instant · Gratis · Tanpa daftar</p>
+        <h1 class="hero-title">
+          <span class="line">Ubah foto</span>
+          <span class="line accent">&amp; video</span>
+          <span class="line">jadi link</span>
+        </h1>
+        <p class="hero-desc">
+          Drag &amp; drop, dapatkan link yang bisa dibagikan dalam hitungan detik.<br>
+          100% di browser kamu. File tidak pernah keluar dari perangkat.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONVERTER -->
+    <section class="converter">
+      <div class="dropzone" id="dropzone">
+        <div class="dropzone-inner">
+          <div class="dropzone-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <h2 class="dropzone-title">Drop foto atau video di sini</h2>
+          <p class="dropzone-sub">atau klik untuk pilih file · JPG, PNG, GIF, WEBP, MP4, WEBM, MOV</p>
+          <input type="file" id="fileInput" accept="image/*,video/*" hidden>
+        </div>
+        <div class="dropzone-glow"></div>
+      </div>
+
+      <div class="result" id="result" hidden>
+        <div class="result-preview" id="preview"></div>
+        <div class="result-info">
+          <div class="file-meta">
+            <span class="file-name" id="fileName"></span>
+            <span class="file-size" id="fileSize"></span>
+          </div>
+          <div class="link-box">
+            <input type="text" id="linkOutput" readonly>
+            <button class="btn-copy" id="copyBtn">
+              <span class="copy-text">Salin link</span>
+              <span class="copied-text">Tersalin!</span>
+            </button>
+          </div>
+          <p class="link-note">Link sementara · aktif selama tab ini masih terbuka</p>
+          <button class="btn-reset" id="resetBtn">Convert lagi</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+      <div class="feature">
+        <span class="feature-num">01</span>
+        <h3>Instant</h3>
+        <p>Tidak ada upload ke server. Link dibuat langsung di browser kamu.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-num">02</span>
+        <h3>Privat</h3>
+        <p>File tetap di perangkat. Tidak ada yang dikirim ke mana pun.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-num">03</span>
+        <h3>Semua media</h3>
+        <p>Foto dan video. Preview dulu sebelum dibagikan.</p>
+      </div>
+    </section>
+
+    <!-- EXTRA SECTION: Supported -->
+    <section class="supported">
+      <div class="supported-header">
+        <p class="eyebrow">Format didukung</p>
+        <h2 class="section-title">Siap untuk hampir semua file</h2>
+      </div>
+      <div class="format-grid">
+        <div class="format-card">
+          <span class="format-type">Image</span>
+          <p>JPG · PNG · GIF · WEBP · SVG · BMP</p>
+        </div>
+        <div class="format-card">
+          <span class="format-type">Video</span>
+          <p>MP4 · WEBM · MOV · MKV · AVI</p>
+        </div>
+        <div class="format-card">
+          <span class="format-type">Privacy</span>
+          <p>File tidak pernah meninggalkan browser</p>
+        </div>
+        <div class="format-card">
+          <span class="format-type">Speed</span>
+          <p>Link tersedia dalam hitungan detik</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h2 class="cta-title">Siap mengubah media jadi link?</h2>
+      <p class="cta-desc">Cukup drop file di atas. Tidak perlu akun, tidak perlu menunggu.</p>
+      <a href="#dropzone" class="btn-cta" id="ctaBtn">Mulai sekarang</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Linkify · Dibuat dengan pure HTML, CSS &amp; JS</p>
+    <p class="footer-note">Terinspirasi dari pengalaman interaktif di Awwwards</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cara kerja — Linkify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <header class="header">
+    <a href="index.html" class="logo">Link<span>ify</span></a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Convert</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="how.html" class="nav-link active">Cara kerja</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <span class="theme-icon"></span>
+    </button>
+  </header>
+
+  <main class="main page">
+    <section class="page-hero">
+      <p class="eyebrow">Proses</p>
+      <h1 class="page-title">Tiga langkah.<br>Tanpa ribet.</h1>
+    </section>
+
+    <section class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <h3>Drop atau pilih</h3>
+          <p>Seret foto atau video ke area dropzone, atau klik untuk membuka file picker. Mendukung format gambar dan video umum.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <h3>Preview langsung</h3>
+          <p>File dibaca secara lokal. Preview muncul bersamaan dengan blob URL yang menunjuk ke file di memori browser.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <h3>Salin &amp; bagikan</h3>
+          <p>Satu klik untuk menyalin link. Buka di tab lain atau bagikan selama halaman ini masih terbuka. Tutup tab = link hangus.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="note-block">
+      <h3>Penting</h3>
+      <p>
+        Karena semuanya berjalan di browser, link bersifat sementara dan hanya
+        berfungsi di perangkat yang sama selama tab tetap terbuka. Untuk link
+        publik permanen kamu butuh layanan hosting. Linkify dirancang untuk
+        berbagi cepat secara lokal dan demo yang mengutamakan privasi.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Linkify · Dibuat dengan pure HTML, CSS &amp; JS</p>
+    <p class="footer-note">Terinspirasi dari pengalaman interaktif di Awwwards</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
